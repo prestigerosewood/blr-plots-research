@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "North Bengaluru Plotted Projects: Open RERA Dataset"
+type: dataset
+authors:
+  - name: "Prestige Olive Oak research"
+    website: "https://prestigeeoliveoak.com/data/"
+date-released: 2026-12-06
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://prestigeeoliveoak.com/data/"
+abstract: "Land use, plot density and open-space figures for 25 gated plotted developments in North Bengaluru (Devanahalli, Bellary Road and IVC Road), taken from Karnataka RERA filings."
+keywords:
+  - Bengaluru
+  - RERA
+  - plotted development
+  - real estate
+  - urban planning
+  - Devanahalli
+  - open data

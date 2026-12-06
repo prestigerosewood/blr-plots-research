@@ -1,0 +1,7 @@
+category,size_sqft,dimensions,plots,share_pct
+Standard,1200,30x40 ft,174,38.3
+Standard,1500,30x50 ft,184,40.5
+Odd-sized,1501-2030,Irregular,66,14.5
+Large,2030-2400,Varies,16,3.5
+Largest,2400-2800,Varies,14,3.1
+Total,,,454,100

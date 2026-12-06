@@ -1,0 +1,225 @@
+{
+  "name": "north-bengaluru-plotted-projects",
+  "title": "North Bengaluru Plotted Projects: Open RERA Dataset",
+  "homepage": "https://prestigeeoliveoak.com/data/",
+  "version": "2026.12",
+  "created": "2026-12-06",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karnataka RERA",
+      "path": "https://rera.karnataka.gov.in/"
+    },
+    {
+      "title": "Prestige Olive Oak research",
+      "path": "https://prestigeeoliveoak.com/data/"
+    }
+  ],
+  "keywords": [
+    "Bengaluru",
+    "RERA",
+    "plotted development",
+    "plot density",
+    "Devanahalli"
+  ],
+  "resources": [
+    {
+      "name": "north-bengaluru-plotted-projects",
+      "path": "data/north-bengaluru-plotted-projects.csv",
+      "title": "Land use and density of North Bengaluru plotted layouts",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "project",
+            "type": "string"
+          },
+          {
+            "name": "developer",
+            "type": "string"
+          },
+          {
+            "name": "village",
+            "type": "string"
+          },
+          {
+            "name": "land_acres",
+            "type": "string"
+          },
+          {
+            "name": "plots",
+            "type": "string"
+          },
+          {
+            "name": "plots_per_acre_gross",
+            "type": "string"
+          },
+          {
+            "name": "plots_per_acre_net",
+            "type": "string"
+          },
+          {
+            "name": "plotted_area_pct",
+            "type": "string"
+          },
+          {
+            "name": "parks_pct",
+            "type": "string"
+          },
+          {
+            "name": "civic_amenity_pct",
+            "type": "string"
+          },
+          {
+            "name": "roads_pct",
+            "type": "string"
+          },
+          {
+            "name": "avg_plot_sqft",
+            "type": "string"
+          },
+          {
+            "name": "land_per_plot_sqft",
+            "type": "string"
+          },
+          {
+            "name": "park_area_per_plot_sqft",
+            "type": "string"
+          },
+          {
+            "name": "est_residents",
+            "type": "string"
+          },
+          {
+            "name": "residents_per_acre",
+            "type": "string"
+          },
+          {
+            "name": "park_sqm_per_resident",
+            "type": "string"
+          },
+          {
+            "name": "est_water_demand_kl_day",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "prestige-plotted-projects-rera",
+      "path": "data/prestige-plotted-projects-rera.csv",
+      "title": "Prestige plotted projects in North Bengaluru: RERA details",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "project",
+            "type": "string"
+          },
+          {
+            "name": "location",
+            "type": "string"
+          },
+          {
+            "name": "rera_number",
+            "type": "string"
+          },
+          {
+            "name": "registered",
+            "type": "string"
+          },
+          {
+            "name": "rera_completion",
+            "type": "string"
+          },
+          {
+            "name": "plots",
+            "type": "string"
+          },
+          {
+            "name": "land_acres",
+            "type": "string"
+          },
+          {
+            "name": "status_dec_2026",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "prestige-olive-oak-plot-mix",
+      "path": "data/prestige-olive-oak-plot-mix.csv",
+      "title": "Prestige Olive Oak plot-size mix",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "size_sqft",
+            "type": "string"
+          },
+          {
+            "name": "dimensions",
+            "type": "string"
+          },
+          {
+            "name": "plots",
+            "type": "string"
+          },
+          {
+            "name": "share_pct",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "prestige-olive-oak-distances",
+      "path": "data/prestige-olive-oak-distances.csv",
+      "title": "Road distances from Prestige Olive Oak",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "destination",
+            "type": "string"
+          },
+          {
+            "name": "road_km",
+            "type": "string"
+          },
+          {
+            "name": "typical_offpeak_minutes",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
